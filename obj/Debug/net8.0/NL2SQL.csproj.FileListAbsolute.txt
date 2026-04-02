@@ -1,0 +1,14 @@
+D:\AI-Sprint\day1-apis\NL2SQL\bin\Debug\net8.0\NL2SQL.exe
+D:\AI-Sprint\day1-apis\NL2SQL\bin\Debug\net8.0\NL2SQL.deps.json
+D:\AI-Sprint\day1-apis\NL2SQL\bin\Debug\net8.0\NL2SQL.runtimeconfig.json
+D:\AI-Sprint\day1-apis\NL2SQL\bin\Debug\net8.0\NL2SQL.dll
+D:\AI-Sprint\day1-apis\NL2SQL\bin\Debug\net8.0\NL2SQL.pdb
+D:\AI-Sprint\day1-apis\NL2SQL\obj\Debug\net8.0\NL2SQL.GeneratedMSBuildEditorConfig.editorconfig
+D:\AI-Sprint\day1-apis\NL2SQL\obj\Debug\net8.0\NL2SQL.AssemblyInfoInputs.cache
+D:\AI-Sprint\day1-apis\NL2SQL\obj\Debug\net8.0\NL2SQL.AssemblyInfo.cs
+D:\AI-Sprint\day1-apis\NL2SQL\obj\Debug\net8.0\NL2SQL.csproj.CoreCompileInputs.cache
+D:\AI-Sprint\day1-apis\NL2SQL\obj\Debug\net8.0\NL2SQL.dll
+D:\AI-Sprint\day1-apis\NL2SQL\obj\Debug\net8.0\refint\NL2SQL.dll
+D:\AI-Sprint\day1-apis\NL2SQL\obj\Debug\net8.0\NL2SQL.pdb
+D:\AI-Sprint\day1-apis\NL2SQL\obj\Debug\net8.0\NL2SQL.genruntimeconfig.cache
+D:\AI-Sprint\day1-apis\NL2SQL\obj\Debug\net8.0\ref\NL2SQL.dll
